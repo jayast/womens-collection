@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "brand": "LIBAS",
+        "title": "Women Pure Cotton Kurta 1",
+        "price": 2574,
+        "originalPrice": 3499,
+        "discount": 26,
+        "image": "./images/user1.jpeg"
+    },
+    {
+        "id": 2,
+        "brand": "LIBAS",
+        "title": "Stylish Rayon Kurta 2",
+        "price": 1999,
+        "originalPrice": 2999,
+        "discount": 33,
+        "image": "./images/user2.jpeg"
+    },
+    {
+        "id": 3,
+        "brand": "VARANGA",
+        "title": "Silk cotton",
+        "price": 999,
+        "originalPrice": 3999,
+        "discount": 20,
+        "image": "./images/user3.jpeg"
+    },
+    {
+        "id": 4,
+        "brand": "JANASYA",
+        "title": "Women fit and flare blue midi",
+        "price": 899,
+        "originalPrice": 2939,
+        "discount": 69,
+        "image": "./images/user4.jpeg"
+    },
+    {
+        "id": 5,
+        "brand": "HONKY TONKY",
+        "title": "Women fit and flare black",
+        "price": 348,
+        "originalPrice": 1099,
+        "discount": 82,
+        "image": "./images/user5.jpeg"
+    },
+    {
+        "id": 6,
+        "brand": "JANASYA",
+        "title": "Stylish Fit and Flare Kurta",
+        "price": 1599,
+        "originalPrice": 2599,
+        "discount": 33,
+        "image": "./images/user6.jpeg"
+    },
+    {
+        "id": 7,
+        "brand": "VARANGA",
+        "title": "Stylish fit for beach",
+        "price": 1999,
+        "originalPrice": 2999,
+        "discount": 88,
+        "image": "./images/user7.jpeg"
+    },
+    {
+        "id": 8,
+        "brand": "LIBAS",
+        "title": "Stylish Rayon purple midi",
+        "price": 1999,
+        "originalPrice": 2999,
+        "discount": 56,
+        "image": "./images/user8.jpeg"
+    },
+    {
+        "id": 9,
+        "brand": "HONKY TONKY",
+        "title": "Women casual ",
+        "price": 499,
+        "originalPrice": 1999,
+        "discount": 19,
+        "image": "./images/user9.jpeg"
+    },
+    {
+        "id": 10,
+        "brand": "LIBAS",
+        "title": "Stylish Brown cotton",
+        "price": 1999,
+        "originalPrice": 2999,
+        "discount": 45,
+        "image": "./images/user10.jpeg"
+    }
+]

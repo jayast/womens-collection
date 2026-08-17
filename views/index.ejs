@@ -1,0 +1,30 @@
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <header class="bg-purple-600 text-white p-4 text-center text-2xl font-bold font-mono">Womens Collections</header>
+    <main class="p-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+            <% products.forEach(p=> { %>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:scale-105 transition">
+                    <img src="<%= p.image %>" class="w-full rounded-t-xl h-80 object-fill" alt="kurta">
+                    <div class="p-4">
+                        <h2 class="text-xl font-bold">
+                            <%= p.brand %>
+                        </h2>
+                        <p class="text-sm text-gray-700">
+                            <%= p.title %>
+                        </p>
+                        <p class="text-green-600 font-semibold mt-2">₹<%= p.price %>
+                                <span class="line-through text-gray-500 ml-2">₹<%= p.originalPrice %>
+                                </span>
+                        </p>
+                        <p class="text-blue-500 text-sm">
+                            <%= p.discount %>% off
+                        </p>
+                    </div>
+                </div>
+                <% }) %>
+        </div>
+    </main>
+</body>
